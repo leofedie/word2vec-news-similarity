@@ -1,0 +1,5 @@
+gensim==4.4.0
+numpy==2.5.5
+notebook==7.6.5
+nbconvert==7.17.2
+ipykernel==7.4.0

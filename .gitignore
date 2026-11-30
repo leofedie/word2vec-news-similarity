@@ -1,0 +1,8 @@
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.bin
+*.bin.gz
+webzio_*.json
+*.html
